@@ -8,14 +8,7 @@
 </head>
 <body>
   <header>
-    <nav aria-label="Main navigation">
-      <a href="/Sijin-Chen.github.io/">Home</a>
-      <a href="/Sijin-Chen.github.io/publications/">Publications</a>
-      <a href="/Sijin-Chen.github.io/talks/">Talks</a>
-      <a href="/Sijin-Chen.github.io/teaching/">Teaching</a>
-      <a href="/Sijin-Chen.github.io/files/CV/CV_Sijin_Chen.pdf">CV</a>
-      <a href="/Sijin-Chen.github.io/contact/">Contact</a>
-    </nav>
+    {% include site-navigation.html %}
 
     <h1>{{ page.title | escape }}</h1>
     {% if page.url == "/" %}
