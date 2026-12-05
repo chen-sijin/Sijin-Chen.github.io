@@ -46,7 +46,7 @@ author_profile: false
         <div class="publication-links">
           <a href="{{ paper.paperurl | escape }}">
             {% if paper.paperurl contains "arxiv.org/" %}arXiv{% else %}Paper{% endif %}
-            <span aria-hidden="true">↗</span>
+            <span class="external-arrow" aria-hidden="true"></span>
           </a>
         </div>
       {% endif %}
