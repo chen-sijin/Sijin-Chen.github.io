@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title | escape }}</title>
+  <link rel="stylesheet" href="/Sijin-Chen.github.io/assets/css/editorial-home.css">
+  <link rel="stylesheet" href="/Sijin-Chen.github.io/assets/css/profile-home.css">
+</head>
+<body>
+  {% assign author = site.author %}
+  {% assign root = '/Sijin-Chen.github.io' %}
+
+  <div class="profile-shell">
+    <aside class="profile-sidebar" aria-label="Profile and navigation">
+      <p class="profile-name">{{ page.title | escape }}</p>
+      <p class="profile-affiliation">PhD student in cosmology · LMU Munich</p>
+
+      <nav class="profile-menu" aria-label="Main navigation">
+        <a href="{{ root }}/" aria-current="page">About</a>
+        <a href="{{ root }}/publications/">Publications</a>
+        <a href="{{ root }}/talks/">Talks</a>
+        <a href="{{ root }}/teaching/">Teaching</a>
+        <a href="{{ root }}/files/CV/CV_Sijin_Chen.pdf">CV</a>
+        <a href="{{ root }}/contact/">Contact</a>
+      </nav>
+
+      <ul class="profile-links" aria-label="Professional profiles">
+        <li><a href="{{ author.orcid | escape }}">ORCID</a></li>
+        <li><a href="https://github.com/{{ author.github | escape }}">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/{{ author.linkedin | escape }}/">LinkedIn</a></li>
+        <li><a href="mailto:{{ author.email | escape }}">Email</a></li>
+      </ul>
+    </aside>
+
+    <main class="profile-main">
+      <h1>About me</h1>
+      <div class="profile-intro">
+        <div class="profile-bio">
+          {{ content }}
+        </div>
+
+        <img class="profile-photo"
+             src="{{ root }}/images/{{ author.avatar | escape }}"
+             alt="Portrait of {{ page.title | escape }}">
+      </div>
+    </main>
+  </div>
+</body>
+</html>
