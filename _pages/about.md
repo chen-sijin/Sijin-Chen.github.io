@@ -1,5 +1,5 @@
 ---
-layout: editorial-home
+layout: profile-home
 permalink: /
 title: "Sijin Chen"
 author_profile: false
