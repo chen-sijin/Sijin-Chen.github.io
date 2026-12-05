@@ -1,5 +1,5 @@
 ---
-title: "2026 Cambridge-LMU Cosmology Meeting"
+title: "Cambridge-LMU Cosmology Meeting"
 collection: talks
 type: "Meeting"
 permalink: /talks/2026-09-29 - 2026-10-01
