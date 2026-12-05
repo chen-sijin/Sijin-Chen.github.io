@@ -206,3 +206,8 @@ main a {
   font-size: 0.9rem;
   white-space: nowrap;
 }
+
+.talk-detail img {
+  max-width: 100%;
+  height: auto;
+}
