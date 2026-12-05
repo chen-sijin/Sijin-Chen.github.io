@@ -1,28 +1,25 @@
 <!doctype html>
 <html lang="en">
-<header>
-  <nav aria-label="Main navigation">
-    <a href="/Sijin-Chen.github.io/">Home</a>
-    <a href="/Sijin-Chen.github.io/publications/">Publications</a>
-    <a href="/Sijin-Chen.github.io/talks/">Talks</a>
-    <a href="/Sijin-Chen.github.io/teaching/">Teaching</a>
-    <a href="/Sijin-Chen.github.io/cv/">CV</a>
-  </nav>
-
-  <h1>{{ page.title | escape }}</h1>
-  {% if page.url == "/" %}
-    <p>PhD student in cosmology · LMU Munich</p>
-  {% endif %}
-</header>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title | escape }}</title>
+  <link rel="stylesheet" href="/Sijin-Chen.github.io/assets/css/editorial-home.css">
+</head>
 <body>
   <header>
     <nav aria-label="Main navigation">
       <a href="/Sijin-Chen.github.io/">Home</a>
-      <a href="#about">About</a>
+      <a href="/Sijin-Chen.github.io/publications/">Publications</a>
+      <a href="/Sijin-Chen.github.io/talks/">Talks</a>
+      <a href="/Sijin-Chen.github.io/teaching/">Teaching</a>
+      <a href="/Sijin-Chen.github.io/cv/">CV</a>
     </nav>
 
     <h1>{{ page.title | escape }}</h1>
-    <p>PhD student in cosmology · LMU Munich</p>
+    {% if page.url == "/" %}
+      <p>PhD student in cosmology · LMU Munich</p>
+    {% endif %}
   </header>
 
   <main id="about">
