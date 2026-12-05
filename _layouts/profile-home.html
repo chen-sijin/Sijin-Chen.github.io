@@ -29,12 +29,12 @@
 
 
       <ul class="profile-links" aria-label="Professional profiles">
-        <li><a href="{{ author.orcid | escape }}">ORCID</a></li>
-        <li><a href="https://inspirehep.net/authors/3237196">INSPIRE</a></li>
-        <li><a href="https://scholar.google.com/citations?user=73S8n98AAAAJ">Google Scholar</a></li>
-        <li><a href="https://github.com/{{ author.github | escape }}">GitHub</a></li>
-        <li><a href="https://www.linkedin.com/in/{{ author.linkedin | escape }}/">LinkedIn</a></li>
-        <li><a href="mailto:{{ author.email | escape }}">Email</a></li>
+        <li><a href="{{ author.orcid | escape }}" aria-label="ORCID" title="ORCID"><span class="profile-icon-academic" aria-hidden="true">&#xe9d9;</span></a></li>
+        <li><a href="https://inspirehep.net/authors/3237196" aria-label="INSPIRE" title="INSPIRE"><span class="profile-icon-academic" aria-hidden="true">&#xe9e9;</span></a></li>
+        <li><a href="https://scholar.google.com/citations?user=73S8n98AAAAJ" aria-label="Google Scholar" title="Google Scholar"><span class="profile-icon-academic" aria-hidden="true">&#xe9d4;</span></a></li>
+        <li><a href="https://github.com/{{ author.github | escape }}" aria-label="GitHub" title="GitHub"><span class="profile-icon-brand" aria-hidden="true">&#xf09b;</span></a></li>
+        <li><a href="https://www.linkedin.com/in/{{ author.linkedin | escape }}/" aria-label="LinkedIn" title="LinkedIn"><span class="profile-icon-brand" aria-hidden="true">&#xf0e1;</span></a></li>
+        <li><a href="mailto:{{ author.email | escape }}" aria-label="Email" title="Email"><span class="profile-icon-regular" aria-hidden="true">&#xf0e0;</span></a></li>
       </ul>
     </aside>
 
