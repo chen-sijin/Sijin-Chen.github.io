@@ -1,5 +1,5 @@
 ---
-title: "2024 Munich Lensing Workshop"
+title: "Munich Lensing Workshop"
 collection: talks
 type: "Workshop talk"
 permalink: /talks/2024-11-14
