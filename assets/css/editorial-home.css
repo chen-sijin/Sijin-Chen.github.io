@@ -254,3 +254,25 @@ nav a[aria-current] {
   outline: 2px solid var(--link);
   outline-offset: 3px;
 }
+
+.external-arrow {
+  display: inline-block;
+  position: relative;
+  width: 0.65em;
+  height: 0.65em;
+  margin-left: 0.2em;
+  vertical-align: 0.05em;
+  border-top: 1px solid currentColor;
+  border-right: 1px solid currentColor;
+}
+
+.external-arrow::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 0.85em;
+  border-top: 1px solid currentColor;
+  transform: rotate(-45deg);
+  transform-origin: right center;
+}
