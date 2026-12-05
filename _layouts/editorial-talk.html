@@ -1,0 +1,19 @@
+---
+layout: editorial-home
+---
+
+<article class="talk-detail">
+  <p><a href="/Sijin-Chen.github.io/talks/">← All talks</a></p>
+
+  {% if page.date %}
+    <p>
+      <time datetime="{{ page.date | date: '%Y-%m-%d' }}">
+        {{ page.date | date: "%B %-d, %Y" }}
+      </time>
+      {% if page.venue %} · {{ page.venue | escape }}{% endif %}
+      {% if page.location %} · {{ page.location | escape }}{% endif %}
+    </p>
+  {% endif %}
+
+  {{ content }}
+</article>
