@@ -1,12 +1,25 @@
 :root {
   color-scheme: light;
   --card: #f3f6fb;
+  --tag: #e7eef8;
   --accent: #a63d40;
   --paper: #ffffff;
   --ink: #192538;
   --muted: #526176;
   --rule: #d6e0ed;
   --link: #234a7d;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --paper: #15171c;
+  --card: #22262e;
+  --tag: #303641;
+  --ink: #edf0f4;
+  --muted: #b7c1ce;
+  --rule: #46505e;
+  --link: #a9cbf5;
+  --accent: #f2a5a9;
 }
 
 * {
@@ -145,7 +158,7 @@ main a {
 }
 
 .publication-tags li {
-  background: #e7eef8;
+  background: var(--tag);
 }
 
 .publication-authors {
@@ -219,4 +232,25 @@ nav a[aria-current] {
   font-weight: 700;
   text-decoration: underline;
   text-underline-offset: 0.35em;
+}
+
+.theme-toggle {
+  align-self: center;
+  padding: 0.1rem 0.65rem;
+  border: 1px solid var(--rule);
+  border-radius: 0.45rem;
+  background: var(--card);
+  color: var(--link);
+  font: inherit;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.theme-toggle:hover {
+  border-color: var(--link);
+}
+
+.theme-toggle:focus-visible {
+  outline: 2px solid var(--link);
+  outline-offset: 3px;
 }
