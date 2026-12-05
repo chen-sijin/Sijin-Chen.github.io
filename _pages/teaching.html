@@ -5,8 +5,34 @@ permalink: /teaching/
 author_profile: false
 ---
 
-{% include base_path %}
+{% assign courses = site.teaching | sort: "date" | reverse %}
 
-{% for post in site.teaching reversed %}
-  {% include archive-single.html %}
-{% endfor %}
+{% if courses.size > 0 %}
+  <ul class="talk-list">
+    {% for course in courses %}
+      <li class="talk-row">
+        <div>
+          <a href="/Sijin-Chen.github.io{{ course.url | uri_escape | escape }}">
+            {{ course.title | escape }}
+          </a>
+          {% if course.role or course.venue %}
+            <br>
+            <small>
+              {{ course.role | escape }}{% if course.role and course.venue %} · {% endif %}{{ course.venue | escape }}
+            </small>
+          {% endif %}
+        </div>
+
+        {% if course.semester %}
+          <span>{{ course.semester | escape }}</span>
+        {% elsif course.date %}
+          <time datetime="{{ course.date | date: '%Y-%m-%d' }}">
+            {{ course.date | date: "%Y" }}
+          </time>
+        {% endif %}
+      </li>
+    {% endfor %}
+  </ul>
+{% else %}
+  <p>Teaching information will be added here.</p>
+{% endif %}
