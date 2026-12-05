@@ -1,8 +1,9 @@
 ---
+layout: editorial-home
 permalink: /
-title: "About me"
-author_profile: true
-redirect_from: 
+title: "Sijin Chen"
+author_profile: false
+redirect_from:
   - /about/
   - /about.html
 ---
