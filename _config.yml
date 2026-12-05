@@ -277,9 +277,8 @@ defaults:
       path: ""
       type: talks
     values:
-      layout: talk
-      author_profile: true
-      share: true
+      layout: editorial-talk
+      author_profile: false
   # _honors
   - scope:
       path: ""
