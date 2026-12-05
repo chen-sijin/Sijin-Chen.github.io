@@ -250,10 +250,8 @@ defaults:
       path: ""
       type: teaching
     values:
-      layout: single
-      author_profile: true
-      share: true
-      comments: true
+      layout: editorial-home
+      author_profile: false
   # _publications
   - scope:
       path: ""
