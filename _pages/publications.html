@@ -5,32 +5,51 @@ permalink: /publications/
 author_profile: false
 ---
 
-{% if site.author.googlescholar %}
-  <div class="wordwrap">You can also find my articles on <a href="{{site.author.googlescholar}}">my Google Scholar profile</a>.</div>
-{% endif %}
+<div class="publication-list">
+  {% assign papers = site.publications | sort: "date" | reverse %}
+  {% for paper in papers %}
+    <article class="publication-card">
+      <h2>{{ paper.title | escape }}</h2>
 
-{% include base_path %}
+      <p class="publication-meta">
+        {% if paper.status %}
+          <span>{{ paper.status | escape }}</span>
+        {% endif %}
+        <span>{{ paper.date | date: "%Y" }}</span>
+      </p>
 
-<!-- New style rendering if publication categories are defined -->
-{% if site.publication_category %}
-  {% for category in site.publication_category  %}
-    {% assign title_shown = false %}
-    {% for post in site.publications reversed %}
-      {% if post.category != category[0] %}
-        {% continue %}
+      {% if paper.authors %}
+        {% assign authors = paper.authors | split: "," %}
+        <p class="publication-authors">
+          {%- for author in authors -%}
+            {%- assign name = author | strip -%}
+            {%- if name == "Sijin Chen" -%}
+              <strong class="publication-self">{{ name | escape }}</strong>
+            {%- else -%}
+              {{ name | escape }}
+            {%- endif -%}
+            {%- unless forloop.last -%}, {% endunless -%}
+          {%- endfor -%}
+        </p>
       {% endif %}
-      {% unless title_shown %}
-        <h2>{{ category[1].title }}</h2><hr />
-        {% assign title_shown = true %}
-      {% endunless %}
-      {% include archive-single.html %}
-    {% endfor %}
+
+      {% if paper.tags and paper.tags.size > 0 %}
+        <ul class="publication-tags" aria-label="Keywords">
+          {% for tag in paper.tags %}
+            <li>{{ tag | escape }}</li>
+          {% endfor %}
+        </ul>
+      {% endif %}
+
+      {% assign paper_link = paper.arxivurl | default: paper.paperurl %}
+      {% if paper_link %}
+        <div class="publication-links">
+          <a href="{{ paper_link | escape }}">
+            {% if paper_link contains "arxiv.org/" %}arXiv{% else %}Paper{% endif %}
+            <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      {% endif %}
+    </article>
   {% endfor %}
-{% else %}
-  {% for post in site.publications reversed %}
-    {% include archive-single.html %}
-  {% endfor %}
-{% endif %}
-
-
-
+</div>
