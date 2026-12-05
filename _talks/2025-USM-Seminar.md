@@ -1,5 +1,5 @@
 ---
-title: "2025 USM Gravitational Lensing Group Seminar"
+title: "USM Gravitational Lensing Group Seminar"
 collection: talks
 type: "Paper Presentation"
 permalink: /talks/2025-03-28
