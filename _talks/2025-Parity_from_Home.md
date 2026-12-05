@@ -1,5 +1,5 @@
 ---
-title: "Parity from Home 2025"
+title: "2025 Parity from Home"
 collection: talks
 type: "Conference"
 permalink: /talks/2025-11-18 - 2025-11-21
