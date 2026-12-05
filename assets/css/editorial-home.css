@@ -78,3 +78,28 @@ main a {
   color: var(--link);
   text-underline-offset: 0.15em;
 }
+
+.archive__item {
+  padding: 1.15rem 0;
+  border-bottom: 1px solid var(--rule);
+}
+
+.archive__item-title {
+  margin: 0 0 0.35rem;
+  font-size: 1.3rem;
+  line-height: 1.35;
+  font-weight: normal;
+}
+
+.archive__item-title a {
+  text-decoration: none;
+}
+
+.archive__item-title a:hover,
+.archive__item-title a:focus-visible {
+  text-decoration: underline;
+}
+
+.archive__item p {
+  margin: 0.35rem 0 0;
+}
