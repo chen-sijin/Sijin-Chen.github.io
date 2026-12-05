@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title | escape }}</title>
+</head>
+<body>
+  <header>
+    <nav aria-label="Main navigation">
+      <a href="{{ '/' | relative_url }}">Home</a>
+      <a href="#about">About</a>
+    </nav>
+
+    <h1>{{ page.title | escape }}</h1>
+    <p>PhD student in cosmology · LMU Munich</p>
+  </header>
+
+  <main id="about">
+    {{ content }}
+  </main>
+</body>
+</html>
