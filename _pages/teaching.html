@@ -5,34 +5,28 @@ permalink: /teaching/
 author_profile: false
 ---
 
-{% assign courses = site.teaching | sort: "date" | reverse %}
+<div class="publication-list">
+  {% assign courses = site.teaching | sort: "date" | reverse %}
+  {% for course in courses %}
+    <article class="publication-card">
+      <h2>
+        <a href="/Sijin-Chen.github.io{{ course.url | uri_escape | escape }}"
+           style="color: inherit;">
+          {{ course.title | escape }}
+        </a>
+      </h2>
 
-{% if courses.size > 0 %}
-  <ul class="talk-list">
-    {% for course in courses %}
-      <li class="talk-row">
-        <div>
-          <a href="/Sijin-Chen.github.io{{ course.url | uri_escape | escape }}">
-            {{ course.title | escape }}
-          </a>
-          {% if course.role or course.venue %}
-            <br>
-            <small>
-              {{ course.role | escape }}{% if course.role and course.venue %} · {% endif %}{{ course.venue | escape }}
-            </small>
-          {% endif %}
-        </div>
+      {% if course.venue %}
+        <p>{{ course.venue | escape }}</p>
+      {% endif %}
 
-        {% if course.semester %}
-          <span>{{ course.semester | escape }}</span>
-        {% elsif course.date %}
-          <time datetime="{{ course.date | date: '%Y-%m-%d' }}">
-            {{ course.date | date: "%Y" }}
-          </time>
-        {% endif %}
-      </li>
-    {% endfor %}
-  </ul>
-{% else %}
-  <p>Teaching information will be added here.</p>
-{% endif %}
+      {% if course.semesters.size > 0 %}
+        <ul class="publication-tags" aria-label="Teaching semesters">
+          {% for semester in course.semesters %}
+            <li>{{ semester | escape }}</li>
+          {% endfor %}
+        </ul>
+      {% endif %}
+    </article>
+  {% endfor %}
+</div>
