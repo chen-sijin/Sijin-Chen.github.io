@@ -1,5 +1,5 @@
 ---
-title: "2026 German Astro Conference"
+title: "German Astro Conference"
 collection: talks
 type: "Conference talk"
 permalink: /talks/2026-09-10
