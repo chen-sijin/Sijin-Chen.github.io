@@ -1,5 +1,5 @@
 ---
-title: "2025 Munich Large-Scale Structure Days"
+title: "Munich Large-Scale Structure Days"
 collection: talks
 type: "Workshop"
 permalink: /talks/2025-10-20 - 2025-10-21
