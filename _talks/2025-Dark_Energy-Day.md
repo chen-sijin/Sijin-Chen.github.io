@@ -1,5 +1,5 @@
 ---
-title: "2025 Munich Dark Energy Day"
+title: "Munich Dark Energy Day"
 collection: talks
 type: "Conference talk"
 permalink: /talks/2025-01-27
