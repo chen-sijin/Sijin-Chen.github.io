@@ -174,3 +174,35 @@ main a {
 .publication-links a:focus-visible {
   border-color: var(--link);
 }
+
+.talk-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.talk-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.15rem 1.25rem;
+  padding: 0.7rem 0;
+  border-bottom: 1px solid var(--rule);
+}
+
+.talk-row a {
+  flex: 1 1 16rem;
+  text-decoration: none;
+}
+
+.talk-row a:hover,
+.talk-row a:focus-visible {
+  text-decoration: underline;
+}
+
+.talk-row time {
+  color: var(--muted);
+  font-size: 0.9rem;
+  white-space: nowrap;
+}
