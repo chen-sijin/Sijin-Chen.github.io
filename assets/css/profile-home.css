@@ -133,3 +133,56 @@
 .profile-bio strong {
   color: var(--accent, #a63d40);
 }
+
+@font-face {
+  font-family: ProfileAcademicIcons;
+  src: url("../fonts/academicons.woff") format("woff");
+  font-display: block;
+}
+
+@font-face {
+  font-family: ProfileBrandIcons;
+  src: url("../webfonts/fa-brands-400.woff2") format("woff2");
+  font-display: block;
+}
+
+@font-face {
+  font-family: ProfileRegularIcons;
+  src: url("../webfonts/fa-regular-400.woff2") format("woff2");
+  font-display: block;
+}
+
+.profile-icon-academic { font-family: ProfileAcademicIcons; }
+.profile-icon-brand { font-family: ProfileBrandIcons; }
+.profile-icon-regular { font-family: ProfileRegularIcons; }
+
+.profile-links {
+  gap: 0.45rem;
+  padding-top: 0.9rem;
+  border-top: 1px solid var(--rule);
+}
+
+.profile-links a {
+  display: grid;
+  place-items: center;
+  width: 2.45rem;
+  height: 2.45rem;
+  border: 1px solid var(--rule);
+  border-radius: 0.75rem;
+  background: var(--card);
+  color: var(--link);
+  font-size: 1.05rem;
+  line-height: 1;
+  text-decoration: none;
+}
+
+.profile-links a:hover,
+.profile-links a:focus-visible {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.profile-links a:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
