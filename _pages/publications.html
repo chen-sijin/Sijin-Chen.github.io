@@ -1,0 +1,55 @@
+---
+layout: editorial-home
+title: "Publications"
+permalink: /publications/
+author_profile: false
+---
+
+<div class="publication-list">
+  {% assign papers = site.publications | sort: "date" | reverse %}
+
+  {% for paper in papers %}
+    <article class="publication-card">
+      <h2>{{ paper.title | escape }}</h2>
+
+      <p class="publication-meta">
+        {% if paper.status and paper.status != "" %}
+          <span>{{ paper.status | escape }}</span>
+        {% endif %}
+        <span>{{ paper.date | date: "%Y" }}</span>
+      </p>
+
+      {% if paper.authors and paper.authors != "" %}
+        {% assign authors = paper.authors | split: "," %}
+        <p class="publication-authors">
+          {%- for author in authors -%}
+            {%- unless forloop.first -%}{{ ", " }}{%- endunless -%}
+            {%- assign name = author | strip -%}
+            {%- if name == "Sijin Chen" -%}
+              <strong class="publication-self">{{ name | escape }}</strong>
+            {%- else -%}
+              {{ name | escape }}
+            {%- endif -%}
+          {%- endfor -%}
+        </p>
+      {% endif %}
+
+      {% if paper.tags.size > 0 %}
+        <ul class="publication-tags" aria-label="Keywords">
+          {% for tag in paper.tags %}
+            <li>{{ tag | escape }}</li>
+          {% endfor %}
+        </ul>
+      {% endif %}
+
+      {% if paper.paperurl and paper.paperurl != "" %}
+        <div class="publication-links">
+          <a href="{{ paper.paperurl | escape }}">
+            {% if paper.paperurl contains "arxiv.org/" %}arXiv{% else %}Paper{% endif %}
+            <span class="external-arrow" aria-hidden="true"></span>
+          </a>
+        </div>
+      {% endif %}
+    </article>
+  {% endfor %}
+</div>

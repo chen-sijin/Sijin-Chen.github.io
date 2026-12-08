@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title | escape }}</title>
+  <script src="/Sijin-Chen.github.io/assets/js/theme.js"></script>
+  <link rel="stylesheet" href="/Sijin-Chen.github.io/assets/css/editorial-home.css">
+</head>
+<body>
+  <header>
+    {% include site-navigation.html %}
+
+    <h1>{{ page.title | escape }}</h1>
+    {% if page.url == "/" %}
+      <p>PhD student in cosmology · LMU Munich</p>
+    {% endif %}
+  </header>
+
+  <main id="about">
+    {{ content }}
+  </main>
+</body>
+</html>

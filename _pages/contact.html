@@ -1,0 +1,25 @@
+---
+layout: editorial-home
+title: "Contact"
+permalink: /contact/
+author_profile: false
+---
+
+<section class="publication-card">
+  <h2>Get in touch</h2>
+
+  <p>University Observatory Munich · LMU Munich</p>
+
+  <p>
+    Feel free to email me about my research, talks, or potential collaborations.
+  </p>
+
+  {% assign contact_email = site.author.email | strip %}
+  {% if contact_email != "" %}
+    <div class="publication-links">
+      <a href="mailto:{{ contact_email | escape }}">
+        {{ contact_email | escape }}
+      </a>
+    </div>
+  {% endif %}
+</section>

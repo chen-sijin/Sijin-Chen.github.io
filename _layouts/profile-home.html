@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sijin Chen | Cosmology PhD Student at LMU Munich</title>
+<meta name="description" content="Sijin Chen is a PhD student in cosmology at LMU Munich, working on large-scale structure, weak lensing, and parity violation.">
+<link rel="canonical" href="https://chen-sijin.github.io/Sijin-Chen.github.io/">
+  <script src="/Sijin-Chen.github.io/assets/js/theme.js"></script>
+  <link rel="stylesheet" href="/Sijin-Chen.github.io/assets/css/editorial-home.css">
+  <link rel="stylesheet" href="/Sijin-Chen.github.io/assets/css/profile-home.css">
+</head>
+<body>
+  {% assign author = site.author %}
+  {% assign root = '/Sijin-Chen.github.io' %}
+
+  <header class="profile-topbar">
+      {% include site-navigation.html %}
+  </header>
+
+  <div class="profile-shell">
+    <aside class="profile-sidebar" aria-label="Profile and navigation">
+        <img class="profile-photo"
+             src="{{ root }}/images/{{ author.avatar | escape }}"
+             alt="Portrait of {{ page.title | escape }}">
+      <p class="profile-name">{{ page.title | escape }}</p>
+      <p class="profile-affiliation">PhD student in cosmology · LMU Munich</p>
+
+
+
+      <ul class="profile-links" aria-label="Professional profiles">
+        <li><a href="{{ author.orcid | escape }}" aria-label="ORCID" title="ORCID"><span class="profile-icon-academic" aria-hidden="true">&#xe9d9;</span></a></li>
+        <li><a href="https://inspirehep.net/authors/3237196" aria-label="INSPIRE" title="INSPIRE"><span class="profile-icon-academic" aria-hidden="true">&#xe9e9;</span></a></li>
+        <li><a href="https://scholar.google.com/citations?user=73S8n98AAAAJ" aria-label="Google Scholar" title="Google Scholar"><span class="profile-icon-academic" aria-hidden="true">&#xe9d4;</span></a></li>
+        <li><a href="https://github.com/{{ author.github | escape }}" aria-label="GitHub" title="GitHub"><span class="profile-icon-brand" aria-hidden="true">&#xf09b;</span></a></li>
+        <li><a href="https://www.linkedin.com/in/{{ author.linkedin | escape }}/" aria-label="LinkedIn" title="LinkedIn"><span class="profile-icon-brand" aria-hidden="true">&#xf0e1;</span></a></li>
+        <li><a href="mailto:{{ author.email | escape }}" aria-label="Email" title="Email"><span class="profile-icon-regular" aria-hidden="true">&#xf0e0;</span></a></li>
+      </ul>
+    </aside>
+
+    <main class="profile-main">
+      <h1>About me</h1>
+      <div class="profile-bio">
+        {{ content }}
+      </div>
+      <section class="research-interests" aria-labelledby="research-heading">
+        <h2 id="research-heading">Research Interests</h2>
+
+        <div class="research-grid">
+          <article class="research-card">
+            <h3>Parity Violation</h3>
+            <p>Testing whether early-Universe physics breaks mirror symmetry, using parity-odd four-point statistics of galaxies and weak lensing.</p>
+          </article>
+
+
+          <article class="research-card">
+            <h3>Primordial Non-Gaussianity</h3>
+            <p>Using higher-order statistics of large-scale structure to look for interactions during inflation beyond the simplest models.</p>
+          </article>
+
+
+          <article class="research-card">
+            <h3>Galaxy Clustering</h3>
+            <p>Modeling and measuring higher-order galaxy correlation functions, including bias, covariance and systematics, for surveys such as DESI.</p>
+          </article>
+
+
+          <article class="research-card">
+            <h3>Weak Lensing</h3>
+            <p>Extracting non-Gaussian information from lensing maps with trispectra and scattering transforms.</p>
+          </article>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
+
+
+
+<!--<article class="research-card">
+            <h3>Parity Violation &amp; Weak Lensing</h3>
+            <p>I use weak-lensing four-point statistics to look for signatures of primordial parity violation in the matter distribution.</p>
+          </article>

@@ -1,0 +1,32 @@
+---
+layout: editorial-home
+title: "Teaching"
+permalink: /teaching/
+author_profile: false
+---
+
+<div class="publication-list">
+  {% assign courses = site.teaching | sort: "date" | reverse %}
+  {% for course in courses %}
+    <article class="publication-card">
+      <h2>
+        <a href="/Sijin-Chen.github.io{{ course.url | uri_escape | escape }}"
+           style="color: inherit;">
+          {{ course.title | escape }}
+        </a>
+      </h2>
+
+      {% if course.venue %}
+        <p>{{ course.venue | escape }}</p>
+      {% endif %}
+
+      {% if course.semesters.size > 0 %}
+        <ul class="publication-tags" aria-label="Teaching semesters">
+          {% for semester in course.semesters %}
+            <li>{{ semester | escape }}</li>
+          {% endfor %}
+        </ul>
+      {% endif %}
+    </article>
+  {% endfor %}
+</div>
