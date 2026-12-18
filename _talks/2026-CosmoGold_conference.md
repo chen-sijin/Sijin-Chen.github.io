@@ -21,7 +21,7 @@ location: "Paris, France"
   <dt>Website</dt>
   <dd><a href="https://indico.aquila-consortium.org/event/1/overview">Event website</a></dd>
   <dt>Type</dt>
-  <dd>Workshop</dd>
+  <dd>Conference</dd>
   </dl>
 </section>
 
