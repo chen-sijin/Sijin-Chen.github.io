@@ -31,19 +31,21 @@ This is the [cosmology workshop](https://indico.aquila-consortium.org/event/1/ov
 This is the <a href="https://chen-sijin.github.io/Sijin-Chen.github.io/files/talk_slides/2025_Munich_Large_Scale_Structure_Days.pdf" target="_blank">slide</a> of my talk this time. 
 
 
-<!--
+On Wednesday, we had cocktail at a building at the Sorbonne University, it looks so fancy!
+
+<img src="../images/2026-CosmoGold_conference/2026_CosmoGold_Wed_dinner.jpg"  style="zoom: 40%;" />
+
+<img src="../images/2026-CosmoGold_conference/2026_CosmoGold_Wed_dinner_toilet.jpg"  style="zoom: 40%;" />
 
 
-The ITP building looks very nice, and the old castle look beutiful under the sunset
+On Thursday, we had dinner at Eiffel tower, the food was so nice there. At experience the whole process of French dinner, appetizers, main course, dessert and once the cutlery has been cleared away, that means there’s no more food. 
 
-<img src="../images/2025-ITP-Heidelberg-Seminar/ITP_building.jpg"  style="zoom: 40%;" />
+<img src="../images/2026-CosmoGold_conference/2026_CosmoGold_Thrus_Eiffel_Tower.jpg"  style="zoom: 40%;" />
 
-<img src="../images/2025-ITP-Heidelberg-Seminar/castle_Heidelberg.jpg"  style="zoom: 40%;" />
+We walked down to the ground floor by stairs from the resturant floor. And some pictures of Paris from Eiffel tower. 
 
-<img src="../images/2025-ITP-Heidelberg-Seminar/2025-ITP-Castle.jpg"  style="zoom: 40%;" />
+<img src="../images/2026-CosmoGold_conference/2026_CosmoGold_Thurs_from_Eiffel.jpg"  style="zoom: 40%;" />
 
-<img src="../images/2025-ITP-Heidelberg-Seminar/2025-Heidelberg-sunset.jpg"  style="zoom: 40%;" />
-
-<img src="../images/2025-ITP-Heidelberg-Seminar/2025-Heidelberg-river.jpg"  style="zoom: 40%;" />
+<img src="../images/2026-CosmoGold_conference/2026_CosmoGold_Thurs_from_tower.jpg"  style="zoom: 40%;" />
 
 -->
