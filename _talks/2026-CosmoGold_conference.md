@@ -25,7 +25,7 @@ location: "Paris, France"
   </dl>
 </section>
 
-This is the [cosmology workshop](https://indico.aquila-consortium.org/event/1/overview) in Paris. This CosmoGold 2026 happens between Dec 14-18, 2026. My topic is about _**Probing Parity Violation with Weak Lensing Trispectrum**_
+This is the [cosmology workshop](https://indico.aquila-consortium.org/event/1/overview) in Paris and my second travel in Paris. This CosmoGold 2026 happened between Dec 14-18, 2026. My topic is about _**Probing Parity Violation with Weak Lensing Trispectrum**_
  
 
 This is the <a href="https://chen-sijin.github.io/Sijin-Chen.github.io/files/talk_slides/2025_Munich_Large_Scale_Structure_Days.pdf" target="_blank">slide</a> of my talk this time. 
