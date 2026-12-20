@@ -8,7 +8,7 @@ author_profile: false
 <ul class="talk-list">
   {% assign talks = site.talks | sort: "date" | reverse %}
   {% for talk in talks %}
-    {% assign talk_type = talk.talk_type | default: "Contributed talk" %}
+    {% assign talk_type = talk.talk_type | default: "" | strip %}
 
     <li class="talk-row">
       <a href="/Sijin-Chen.github.io{{ talk.url | uri_escape | escape }}">
@@ -16,9 +16,11 @@ author_profile: false
       </a>
 
       <div class="talk-row-meta">
+        {% if talk_type != "" %}
         <span class="talk-badge talk-badge--{{ talk_type | slugify }}">
           {{ talk_type | escape }}
         </span>
+        {% endif %}
         <time datetime="{{ talk.date | date: '%Y-%m-%d' }}">
           {{ talk.date | date: "%b %d, %Y" }}
         </time>
