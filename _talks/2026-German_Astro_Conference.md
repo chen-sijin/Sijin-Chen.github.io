@@ -6,6 +6,7 @@ permalink: /talks/2026-09-10
 venue: "MIAPbP Seminar Room"
 date: 2026-09-10
 location: "Munich, Bavaria"
+talk_type: "Contributed talk"
 ---
 
 <section class="talk-card" aria-label="Talk details">
@@ -20,8 +21,11 @@ location: "Munich, Bavaria"
   <dd>MIAPbP Seminar Room</dd>
   <dt>Website</dt>
   <dd><a href="https://ag2026.astronomische-gesellschaft.de/view_splinter.php?session=LargeScale">Event website</a></dd>
+  {% assign detail_type = page.talk_type | default: "" | strip %}
+  {% if detail_type != "" %}
   <dt>Type</dt>
-  <dd>Conference talk</dd>
+  <dd>{{ detail_type | escape }}</dd>
+  {% endif %}
   </dl>
 </section>
 

@@ -6,6 +6,7 @@ permalink: /talks/2025-02-26
 venue: "Institute for Theoretical Physics"
 date: 2025-02-26
 location: "Heidelberg, Baden-Württemberg"
+talk_type: "Invited talk"
 ---
 
 <section class="talk-card" aria-label="Talk details">
@@ -18,8 +19,11 @@ location: "Heidelberg, Baden-Württemberg"
   <dd>Heidelberg, Baden-Württemberg</dd>
   <dt>Venue</dt>
   <dd>Institute for Theoretical Physics</dd>
+  {% assign detail_type = page.talk_type | default: "" | strip %}
+  {% if detail_type != "" %}
   <dt>Type</dt>
-  <dd>Seminar</dd>
+  <dd>{{ detail_type | escape }}</dd>
+  {% endif %}
   </dl>
 </section>
 

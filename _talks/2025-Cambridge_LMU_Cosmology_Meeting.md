@@ -6,6 +6,7 @@ permalink: /talks/2025-09-16 - 2025-09-18
 venue: "Universitäts-Sternwarte München"
 date: 2025-09-17
 location: "Munich, Bayern"
+talk_type: "Contributed talk"
 ---
 
 <section class="talk-card" aria-label="Talk details">
@@ -22,8 +23,11 @@ location: "Munich, Bayern"
   <dd>Universitäts-Sternwarte München</dd>
   <dt>Website</dt>
   <dd><a href="https://indico.physik.uni-muenchen.de/event/570/overview">Event website</a></dd>
+  {% assign detail_type = page.talk_type | default: "" | strip %}
+  {% if detail_type != "" %}
   <dt>Type</dt>
-  <dd>Meeting</dd>
+  <dd>{{ detail_type | escape }}</dd>
+  {% endif %}
   </dl>
 </section>
 

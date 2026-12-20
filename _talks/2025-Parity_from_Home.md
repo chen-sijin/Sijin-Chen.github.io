@@ -6,6 +6,7 @@ permalink: /talks/2025-11-18 - 2025-11-21
 venue: "Online Conference"
 date: 2025-11-18
 location: "Online"
+talk_type: "Contributed talk"
 ---
 
 <section class="talk-card" aria-label="Talk details">
@@ -22,8 +23,11 @@ location: "Online"
   <dd>Online Conference</dd>
   <dt>Website</dt>
   <dd><a href="https://parity.cosmodiscussion.com/">Event website</a></dd>
+  {% assign detail_type = page.talk_type | default: "" | strip %}
+  {% if detail_type != "" %}
   <dt>Type</dt>
-  <dd>Conference</dd>
+  <dd>{{ detail_type | escape }}</dd>
+  {% endif %}
   </dl>
 </section>
 

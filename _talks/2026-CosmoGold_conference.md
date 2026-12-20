@@ -6,6 +6,7 @@ permalink: /talks/2026-12-14 - 2026-12-18
 venue: "Institut d'Astrophysique de Paris"
 date: 2026-12-18
 location: "Paris, France"
+talk_type: "Contributed talk"
 ---
 
 <section class="talk-card" aria-label="Talk details">
@@ -20,8 +21,11 @@ location: "Paris, France"
   <dd>Institut d'Astrophysique de Paris</dd>
   <dt>Website</dt>
   <dd><a href="https://indico.aquila-consortium.org/event/1/overview">Event website</a></dd>
+  {% assign detail_type = page.talk_type | default: "" | strip %}
+  {% if detail_type != "" %}
   <dt>Type</dt>
-  <dd>Conference</dd>
+  <dd>{{ detail_type | escape }}</dd>
+  {% endif %}
   </dl>
 </section>
 

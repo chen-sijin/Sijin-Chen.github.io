@@ -6,6 +6,7 @@ permalink: /talks/2024-03-24
 venue: "Ringberg"
 date: 2024-03-24
 location: "Tegernsee, Munich, Bavaria"
+talk_type: "Contributed talk"
 ---
 
 <section class="talk-card" aria-label="Talk details">
@@ -18,8 +19,11 @@ location: "Tegernsee, Munich, Bavaria"
   <dd>Tegernsee, Munich, Bavaria</dd>
   <dt>Venue</dt>
   <dd>Ringberg</dd>
+  {% assign detail_type = page.talk_type | default: "" | strip %}
+  {% if detail_type != "" %}
   <dt>Type</dt>
-  <dd>Conference talk</dd>
+  <dd>{{ detail_type | escape }}</dd>
+  {% endif %}
   </dl>
 </section>
 

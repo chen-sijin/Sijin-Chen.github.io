@@ -6,6 +6,7 @@ permalink: /talks/2025-03-28
 venue: "Universitäts-Sternwarte München"
 date: 2025-03-28
 location: "Munich, Bavaria"
+talk_type: "Seminar"
 ---
 
 <section class="talk-card" aria-label="Talk details">
@@ -18,8 +19,11 @@ location: "Munich, Bavaria"
   <dd>Munich, Bavaria</dd>
   <dt>Venue</dt>
   <dd>Universitäts-Sternwarte München</dd>
+  {% assign detail_type = page.talk_type | default: "" | strip %}
+  {% if detail_type != "" %}
   <dt>Type</dt>
-  <dd>Paper Presentation</dd>
+  <dd>{{ detail_type | escape }}</dd>
+  {% endif %}
   </dl>
 </section>
 

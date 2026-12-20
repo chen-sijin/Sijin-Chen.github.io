@@ -6,6 +6,7 @@ permalink: /talks/2026-09-29 - 2026-10-01
 venue: "Kavli Institute for Cosmology, Cambridge"
 date: 2026-09-30
 location: "Cambridge, UK"
+talk_type: "Contributed talk"
 ---
 
 <section class="talk-card" aria-label="Talk details">
@@ -22,8 +23,11 @@ location: "Cambridge, UK"
   <dd>Kavli Institute for Cosmology, Cambridge</dd>
   <dt>Website</dt>
   <dd><a href="https://indico.physik.uni-muenchen.de/event/717/overview">Event website</a></dd>
+  {% assign detail_type = page.talk_type | default: "" | strip %}
+  {% if detail_type != "" %}
   <dt>Type</dt>
-  <dd>Meeting</dd>
+  <dd>{{ detail_type | escape }}</dd>
+  {% endif %}
   </dl>
 </section>
 

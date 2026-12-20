@@ -6,6 +6,7 @@ permalink: /talks/2026-06-30 - 2026-06-30
 venue: "Max Planck Institute for Extraterrestrial Physics"
 date: 2026-06-30
 location: "Munich, Bayern"
+talk_type: "Contributed talk"
 ---
 
 <section class="talk-card" aria-label="Talk details">
@@ -20,8 +21,11 @@ location: "Munich, Bayern"
   <dd>Max Planck Institute for Extraterrestrial Physics</dd>
   <dt>Website</dt>
   <dd><a href="https://indico.ph.tum.de/event/8026/overview">Event website</a></dd>
+  {% assign detail_type = page.talk_type | default: "" | strip %}
+  {% if detail_type != "" %}
   <dt>Type</dt>
-  <dd>Workshop</dd>
+  <dd>{{ detail_type | escape }}</dd>
+  {% endif %}
   </dl>
 </section>
 

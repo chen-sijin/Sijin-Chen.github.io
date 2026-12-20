@@ -6,6 +6,7 @@ permalink: /talks/2024-11-14
 venue: "MIAPbP Seminar Room"
 date: 2024-11-14
 location: "Munich, Bavaria"
+talk_type: "Contributed talk"
 ---
 
 <section class="talk-card" aria-label="Talk details">
@@ -20,8 +21,11 @@ location: "Munich, Bavaria"
   <dd>MIAPbP Seminar Room</dd>
   <dt>Website</dt>
   <dd><a href="https://indico.ph.tum.de/event/7717/">Event website</a></dd>
+  {% assign detail_type = page.talk_type | default: "" | strip %}
+  {% if detail_type != "" %}
   <dt>Type</dt>
-  <dd>Workshop talk</dd>
+  <dd>{{ detail_type | escape }}</dd>
+  {% endif %}
   </dl>
 </section>
 
