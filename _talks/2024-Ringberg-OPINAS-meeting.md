@@ -1,5 +1,5 @@
 ---
-title: "Ringberg OPINAS meeting"
+title: "Ringberg OPINAS Meeting"
 collection: talks
 type: "Conference talk"
 permalink: /talks/2024-03-24
