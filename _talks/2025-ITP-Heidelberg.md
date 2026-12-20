@@ -6,7 +6,7 @@ permalink: /talks/2025-02-26
 venue: "Institute for Theoretical Physics"
 date: 2025-02-26
 location: "Heidelberg, Baden-Württemberg"
-talk_type: "Invited talk"
+talk_type: "Seminar"
 ---
 
 <section class="talk-card" aria-label="Talk details">
