@@ -1,6 +1,6 @@
 ---
 layout: editorial-home
-title: "Talks, Conference & Seminars"
+title: "Talks, Conferences & Seminars"
 permalink: /talks/
 author_profile: false
 ---
@@ -8,13 +8,21 @@ author_profile: false
 <ul class="talk-list">
   {% assign talks = site.talks | sort: "date" | reverse %}
   {% for talk in talks %}
+    {% assign talk_type = talk.talk_type | default: "Contributed talk" %}
+
     <li class="talk-row">
       <a href="/Sijin-Chen.github.io{{ talk.url | uri_escape | escape }}">
         {{ talk.title | escape }}
       </a>
-      <time datetime="{{ talk.date | date: '%Y-%m-%d' }}">
-        {{ talk.date | date: "%b %d, %Y" }}
-      </time>
+
+      <div class="talk-row-meta">
+        <span class="talk-badge talk-badge--{{ talk_type | slugify }}">
+          {{ talk_type | escape }}
+        </span>
+        <time datetime="{{ talk.date | date: '%Y-%m-%d' }}">
+          {{ talk.date | date: "%b %d, %Y" }}
+        </time>
+      </div>
     </li>
   {% endfor %}
 </ul>
