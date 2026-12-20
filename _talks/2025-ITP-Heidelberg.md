@@ -1,5 +1,5 @@
 ---
-title: "ITP Heidelberg"
+title: "ITP Heidelberg Seminar"
 collection: talks
 type: "Seminar"
 permalink: /talks/2025-02-26
