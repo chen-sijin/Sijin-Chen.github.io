@@ -312,3 +312,58 @@ nav a[aria-current] {
   margin: 0;
   overflow-wrap: anywhere;
 }
+
+
+.talk-row-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 1rem;
+}
+
+.talk-badge {
+  display: inline-block;
+  padding: 0.1rem 0.55rem;
+  border: 1px solid;
+  border-radius: 999px;
+  font-family: system-ui, sans-serif;
+  font-size: 0.75rem;
+  line-height: 1.6;
+  white-space: nowrap;
+}
+
+.talk-badge--contributed-talk {
+  color: #234a7d;
+  background: #eaf1fb;
+  border-color: #b7cce8;
+}
+
+.talk-badge--invited-talk {
+  color: #a63d40;
+  background: #fbeef0;
+  border-color: #e5b7bc;
+}
+
+.talk-badge--seminar {
+  color: #24634d;
+  background: #eaf5ef;
+  border-color: #abcdbb;
+}
+
+:root[data-theme="dark"] .talk-badge--contributed-talk {
+  color: #a9cbf5;
+  background: #233247;
+  border-color: #496381;
+}
+
+:root[data-theme="dark"] .talk-badge--invited-talk {
+  color: #f2a5a9;
+  background: #40282f;
+  border-color: #80515b;
+}
+
+:root[data-theme="dark"] .talk-badge--seminar {
+  color: #a0d8bc;
+  background: #20392f;
+  border-color: #456f5b;
+}
